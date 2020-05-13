@@ -21,12 +21,13 @@ You are required to follow the steps below to complete your ICP today
 
 ### ### > > _**### File Manipulation and Input**_
 
-https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/2.png
+![2](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/2.png)
+
+
+![3](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/3.png)
 
 
 
-
-https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/3.png
 
 
 
