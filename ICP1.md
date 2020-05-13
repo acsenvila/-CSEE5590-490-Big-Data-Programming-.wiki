@@ -19,7 +19,7 @@ You are required to follow the steps below to complete your ICP today
 ![Cloudera OS used for Big Data Programming](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/1.png)
 
 
-> _**### File Manipulation and Input**_
+### ### > > _**### File Manipulation and Input**_
 
 https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/2.png
 
