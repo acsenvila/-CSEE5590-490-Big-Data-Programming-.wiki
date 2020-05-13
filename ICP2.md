@@ -14,7 +14,6 @@ https://umkc.box.com/s/r4jtmjnoip7g0q8tzyqb2naa78u50t3c
 * 2. Counting the frequency of  words in given text file that starts with letter ‘a’
 Input - 
 Mapper Function Coding Example  - 
-
-
+![Mapper](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%202/docs/Mapper.JPG)
 
 Reducer Function Coding Example  - 
