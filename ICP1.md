@@ -27,20 +27,10 @@ You are required to follow the steps below to complete your ICP today
 ![3](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/3.png)
 
 
+![4](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/4.png)
 
-
-
-
-
-
-https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/4.png
-
-
-
-
-
-
-https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/5.png
+### ### _**### Output**_
+![5](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/5.png)
 
 ### ****References****
 1. https://www.cloudera.com/
