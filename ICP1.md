@@ -3,7 +3,7 @@ Implementation of ICP-1 Big Data Programming. For this ICP, Cloudera in Oracle V
 
 
 
-https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%201/docs/1.png
+
 
 
 
