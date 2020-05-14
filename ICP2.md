@@ -17,3 +17,6 @@ Mapper Function Coding Example  -
 ![Mapper](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%202/docs/Mapper.JPG)
 
 Reducer Function Coding Example  - 
+![Reducer ](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%202/docs/Reducer.JPG)
+
+### ### Output
