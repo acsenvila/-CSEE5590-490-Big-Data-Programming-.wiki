@@ -21,10 +21,10 @@ Reducer Function Coding Example  -
 
 ### ### Output
 **### WordCount Output**
-https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%202/docs/output.JPG
+![](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%202/docs/output.JPG)
 
 ### **Output of words starting with letter a**
-https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%202/docs/output1.JPG
+![](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%202/docs/output1.JPG)
 
 **### More Output**
-https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%202/docs/output2.JPG
+![](https://github.com/acsenvila/-CSEE5590-490-Big-Data-Programming-/blob/master/ICP%202/docs/output2.JPG)
